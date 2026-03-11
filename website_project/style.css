@@ -1,0 +1,184 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #0B3C45;
+    background-color: #f9f9f9;
+}
+@media (max-height: 808px) {
+.hero {
+    
+    position: static;
+    text-align:center;
+    color: white;
+    background-image: url('images/principal.png');
+    background-size:100% ;       /* cobre toda a área */
+    background-position:sticky ;  /* centraliza */
+    background-repeat: no-repeat;/* não repete */
+    top: 0;
+    height: 808px;                /* altura do banner */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+}
+.banner {
+    width: 100%;
+    max-height: 400px;
+    object-fit: contain;
+}
+.hero-content {
+    position: static;
+    top: 40%;
+    text-align: center;
+    margin-right: 400px;
+   
+    color: white;
+    font-display:auto;
+}
+.hero-content h1 {
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+.hero-content button {
+    background-color: #1C7131;
+    color: white;
+    border: none;
+    margin-top: 20px;
+    padding: 20px 50px;
+    cursor: pointer;
+    font-size: 1em;
+    border-radius: 5px;
+}
+
+.servicos {
+    padding: 40px 20px;
+    text-align: center;
+}
+.servicos-lista {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.servico-item {
+    width: 300px;
+    text-align: center;
+}
+.servico-item img {
+    width: 100%;
+    height: auto;
+}
+.faq {
+    text-align:left;
+    background-color: #0B3C45;
+    color: white;
+    padding: 60px;
+    font-size: 1.3em;
+
+   
+}
+ .linha {
+    border: none;            /* remove a borda padrão */
+    height: 2px;             /* define a altura da linha */
+    background-color: #ffffff; /* cor da linha */
+    margin: 30px ;          /* espaço acima e abaixo */
+    width: 89%;              /* largura da linha (opcional) */
+}
+
+.faq-item {
+    margin-bottom: 10px;
+    cursor: pointer;
+    font-size: 1em;
+}
+.faq-item h3 {
+    margin-left: 70px;
+}
+.faq-resposta {
+    display: none;
+    margin-top: 20px;
+
+}
+.sobre {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    background-image: url(images/sobre.png);
+    background-size: 100% 100%;
+    height: 800px;
+    background-repeat:no-repeat;
+    margin-bottom: 0;
+    bottom: 0;
+    align-items: center;
+    justify-content: center;
+    position: static;
+    text-align:center;
+    background-position:static;
+
+}
+
+
+.sobre-texto {
+    max-width: 600px;
+    padding: 30px;
+    padding-right: 5%;
+    text-align:justify;
+    background-color: #ffffff;
+    border-radius: 30px;
+}
+.contato {
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 20px;
+
+}
+.contato button {
+    background-color:#1C7131;
+    color: #ffffff;
+    border: none;
+    padding: 20px 55px;
+    margin-top: 10px;
+    font-size: 1em;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.contato button img {
+    height: 20px;
+    vertical-align: middle;
+    margin-right: 5px;
+}
+footer{
+    font-size: 10px;
+    color: #ffffff;
+    padding: 30px;
+    background-color: #121212;
+}
+
+
+/* Responsividade para telas menores */
+@media (max-width: 768px) {
+    .hero {
+        height: auto;
+        background-size: cover;
+        padding: 20px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero-content {
+        width: 100%;
+        text-align: left;
+    }
+
+    .hero-content h1 {
+        font-size: 1.5em;
+    }
+
+    .hero-content button {
+        width: 100%;
+        font-size: 1em;
+    }
+}
